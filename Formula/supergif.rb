@@ -1,27 +1,27 @@
 class Supergif < Formula
   desc "GIF89a encoder for short videos"
   homepage "https://github.com/jordanful/supergif"
-  version "0.1.2"
+  version "0.1.3"
 
   on_macos do
     on_arm do
-      url "https://github.com/jordanful/supergif/releases/download/v0.1.2/supergif-v0.1.2-aarch64-apple-darwin.tar.gz"
-      sha256 "bf8989e10659efa5d998b671ec229d5a7179ea064e94b2eaa3984e59adb3a6f9"
+      url "https://github.com/jordanful/supergif/releases/download/v0.1.3/supergif-v0.1.3-aarch64-apple-darwin.tar.gz"
+      sha256 "db6c5c0f25e12f02115760c2fa1750b032f43c128963be324b5f551d7edc5325"
     end
     on_intel do
-      url "https://github.com/jordanful/supergif/releases/download/v0.1.2/supergif-v0.1.2-x86_64-apple-darwin.tar.gz"
-      sha256 "ec70489e26be595ca516eb77709880170400e8b17ccba5c785d4f89aab53abfa"
+      url "https://github.com/jordanful/supergif/releases/download/v0.1.3/supergif-v0.1.3-x86_64-apple-darwin.tar.gz"
+      sha256 "a01d9792c15cb2ef4cdce4dc3aedf9b7e6a6888042d171a9eed49dda6898eeca"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/jordanful/supergif/releases/download/v0.1.2/supergif-v0.1.2-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "a8724abce190f0e8b2b9a166894c310e3d7de5fa58190c2fc1c7355f7e0ea37b"
+      url "https://github.com/jordanful/supergif/releases/download/v0.1.3/supergif-v0.1.3-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "a61c9e1ae795bb163028cfcd134f5310c9c0bc60cf7f23aa367c5f9c9b298c91"
     end
     on_intel do
-      url "https://github.com/jordanful/supergif/releases/download/v0.1.2/supergif-v0.1.2-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "e292099fa87d686848b9d592c5af1b7d47515675d7ad286a806ebfb97c9c3f09"
+      url "https://github.com/jordanful/supergif/releases/download/v0.1.3/supergif-v0.1.3-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "eed87f1780c80fe39395c5cfe0eef6590ec998057858f3053d86c1c0f2edb2c7"
     end
   end
 
